@@ -1,0 +1,4 @@
+# originals (large, with camera metadata); the site only uses the web-sized copies in assets/
+Images/
+.DS_Store
+__pycache__/
