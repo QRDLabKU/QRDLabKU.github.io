@@ -58,7 +58,8 @@
           "url": "http://www.alexrothkopf.de/"
         }
       ],
-      "copyright": "Quantum Real-Time Dynamics Laboratory, Korea University"
+      "copyright": "Quantum Real-Time Dynamics Laboratory, Korea University",
+      "copyright_year": 2027
     }
   },
   "main": {

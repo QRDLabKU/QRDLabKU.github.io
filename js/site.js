@@ -55,7 +55,7 @@
     toggle.addEventListener("click", () => { const open = nav.classList.toggle("is-open"); toggle.setAttribute("aria-expanded", open); });
   }
   function renderFooter(C) {
-    const f = C.site.footer, year = new Date().getFullYear();
+    const f = C.site.footer, year = Math.max(new Date().getFullYear(), +f.copyright_year || 0);   // never earlier than the year set in content.json
     $("#footer").replaceChildren(el(`<div class="footer"><div class="wrap">
       <div class="footer__grid">
         <a class="footer__logo" href="${esc(f.logo_link)}"><img src="${esc(f.logo)}" alt="${esc(f.logo_alt)}" width="88" height="118"></a>
